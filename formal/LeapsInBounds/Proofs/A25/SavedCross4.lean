@@ -1,0 +1,48 @@
+import LeapsInBounds.Proofs.A25.SavedCut4
+namespace A25.EvenCase
+open Finset
+set_option maxHeartbeats 5000000
+variable {x : Code 54} {i j k : I}
+
+variable {a b : J} {u : ℤ} {C F : Finset I} {w : I → ℤ}
+
+lemma savedCross (g : Good x) (e : 20 ≤ D x i j) (hu : u=1 ∨ u= -1)
+    (m : (bank x a u).card=28) (l : lightBank x a u) (h : ¬(i ∈ bank x a u ∧ j ∈ bank x a u))
+    (p0 : i ∈ bank x a u ∨ j ∈ bank x a u) :
+    24 ≤ (∑ v ∈ bank x a u ∩ ({i,j} : Finset I)ᶜ, savedCut x ({i,j} : Finset I)ᶜ (bank x a u) v) ∨
+      52 ≤ N x 14+4*(∑ v, tired x v) := by
+  let T := ({i,j} : Finset I)ᶜ
+  let B := bank x a u
+  have ne : i≠j := by rintro rfl;rw [Dself] at e;omega
+  have size : 25 ≤ ((Bᶜ ∩ T).card:ℤ) := by
+    have r := card_union_add_card_inter Bᶜ T
+    have t : (Bᶜ ∪ T).card < Fintype.card I := by
+      rw [← card_univ];apply card_lt_card;refine ⟨subset_univ _,?_⟩;intro hh
+      rcases p0 with hi|hj
+      · have h0 := hh (mem_univ i);simp [B,T,hi] at h0
+      have h0 := hh (mem_univ j);simp [B,T,hj] at h0
+    have v : B.card=28 := m
+    rw [card_compl,v,show T.card=54-2 by unfold T;rw [card_compl,card_pair ne];rfl] at r
+    unfold I at *;rw [Fintype.card_fin] at r t;omega
+  have sub (C : Finset I) (w : I → ℤ) (p : shard x a u C w) (c : C.card=6) : C ⊆ T := by
+    have t := capClosed g hu p (fun z _ => shardCap g hu p l z) c
+    intro z hz;apply mem_compl.mpr;intro y
+    have r := t z hz;rcases (show z=i ∨ z=j by simpa using y) with rfl|rfl
+    · rw [matchEq g e] at r;exact h ⟨p.sub hz,p.sub r⟩
+    rw [matchEq g (show 20 ≤ D x z i by rw [Dsymm];exact e)] at r;exact h ⟨p.sub r,p.sub hz⟩
+  let P (v : I) := if v ∈ T then savedCut x T B v else 0
+  have pn (v : I) : 0 ≤ P v := by unfold P;split;exact le_max_left _ _;exact le_refl _
+  have six (C : Finset I) (hc : groupSix x a u C) : 8 ≤ ∑ v ∈ C, P v := by
+    obtain ⟨c,w,p⟩ := hc
+    have y := sub C w p c
+    have z := savedSix g hu m l p c y
+    unfold P;rw [sum_congr rfl (fun v hv => ite_eq_left (y hv))]
+    unfold B at size ⊢;change 8 ≤ ∑ z ∈ C, savedCut x T (bank x a u) z;omega
+  have h0 := richPack g hu l m P (shardPay x a u) pn (richNN x a u) six (fun _ _ => richNormal g hu l m)
+  rcases h0 with h0|h0
+  · left;unfold P at h0;rw [← sum_filter,filter_mem_eq_inter] at h0;exact h0
+  have t := sum_le_sum_of_subset_of_nonneg (f:=tired x) (subset_univ (bank x a u)) (fun v _ _ => tiredNN x v)
+  unfold shardPay at h0;rw [sum_add_distrib,← mul_sum] at h0
+  right;have := offBound x a u;omega
+
+end A25.EvenCase
