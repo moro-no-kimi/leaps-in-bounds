@@ -1,0 +1,26 @@
+name: Verify A25.upper53
+on:
+  push:
+    branches: [evidence/a25-upper53]
+    paths: [.github/workflows/verify-a25-upper53.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.repository == 'moro-no-kimi/leaps-in-bounds'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Install elan 4.5.0
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 -o elan.tar.gz https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz' | sha256sum -c -
+          tar -xzf elan.tar.gz
+          ./elan-init -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build from source and replay the positive and negative requests
+        run: sh a25-replay/replay.sh
