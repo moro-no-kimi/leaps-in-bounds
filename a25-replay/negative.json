@@ -1,0 +1,302 @@
+[
+  {
+    "id": "negative-54-target",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Result",
+    "theorem": "A25.upper54_of_excluded"
+  },
+  {
+    "id": "negative-55-target",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      54
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Result",
+    "theorem": "A25.upper55_of_excluded"
+  },
+  {
+    "id": "upper54-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Upper54",
+    "theorem": "A25.upper54"
+  },
+  {
+    "id": "forced-pair-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Mixed4",
+    "theorem": "A25.EvenCase.forcedPair"
+  },
+  {
+    "id": "fan-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Fan4",
+    "theorem": "A25.EvenCase.fanOrDrop"
+  },
+  {
+    "id": "cases-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Cases4",
+    "theorem": "A25.EvenCase.cases53"
+  },
+  {
+    "id": "triangle-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Incidence4",
+    "theorem": "A25.EvenCase.triangleIncidence"
+  },
+  {
+    "id": "combined-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Combined4",
+    "theorem": "A25.EvenCase.combined53"
+  },
+  {
+    "id": "switch-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.SwitchResult4",
+    "theorem": "A25.EvenCase.switch53"
+  },
+  {
+    "id": "far-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.FarResult4",
+    "theorem": "A25.EvenCase.far53"
+  },
+  {
+    "id": "cone-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.ConeResult4",
+    "theorem": "A25.EvenCase.cone53"
+  },
+  {
+    "id": "wing-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.WingResult4",
+    "theorem": "A25.EvenCase.wing53"
+  },
+  {
+    "id": "pulse-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.PulseResult4",
+    "theorem": "A25.EvenCase.pulse53"
+  },
+  {
+    "id": "shadow-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.ShadowResult4",
+    "theorem": "A25.EvenCase.shadow53"
+  },
+  {
+    "id": "blend-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.BlendResult4",
+    "theorem": "A25.EvenCase.blend53"
+  },
+  {
+    "id": "patch-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.PatchResult4",
+    "theorem": "A25.EvenCase.patch53"
+  },
+  {
+    "id": "shard-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.ShardResult4",
+    "theorem": "A25.EvenCase.shard53"
+  },
+  {
+    "id": "bank-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.BankResult4",
+    "theorem": "A25.EvenCase.bank53"
+  },
+  {
+    "id": "edge-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.EdgeResult4",
+    "theorem": "A25.EvenCase.edge53"
+  },
+  {
+    "id": "gate-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.GateResult4",
+    "theorem": "A25.EvenCase.gate53"
+  },
+  {
+    "id": "price-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.PriceResult4",
+    "theorem": "A25.EvenCase.price53"
+  },
+  {
+    "id": "duo-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.DuoResult4",
+    "theorem": "A25.EvenCase.duo53"
+  },
+  {
+    "id": "mirror-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.MirrorResult4",
+    "theorem": "A25.EvenCase.mirror53"
+  },
+  {
+    "id": "upper53-as-52",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      52
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Upper53",
+    "theorem": "A25.upper53"
+  },
+  {
+    "id": "exclude54-as-53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Upper53",
+    "theorem": "A25.exclude54"
+  }
+]

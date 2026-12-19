@@ -1,0 +1,32 @@
+{
+  "raw_distance_histogram": {
+    "12": 950,
+    "25": 1,
+    "14": 300,
+    "24": 25,
+    "13": 50
+  },
+  "normalized_distance_histogram": {
+    "12": 976,
+    "24": 26,
+    "14": 324
+  },
+  "N_ordered": {
+    "12": 1952,
+    "14": 648,
+    "16": 0,
+    "18": 0,
+    "20": 0,
+    "22": 0,
+    "24": 52
+  },
+  "K": 960,
+  "L": 1560,
+  "A": 112,
+  "B": 96,
+  "energy": 67792,
+  "even_column_count": 1,
+  "control_B_lower": 96,
+  "identities": "A, energy, B, and A+B formulas independently asserted; 52-row column bound uses its own mod-4 case",
+  "far24_third_checks": 1300
+}

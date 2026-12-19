@@ -1,0 +1,14 @@
+[
+  {
+    "id": "binary-code-25-12-upper53",
+    "statementModule": "LeapsInBounds.Statements.BinaryCode",
+    "statement": "LeapsInBounds.BinaryCode.UpperBound",
+    "args": [
+      25,
+      12,
+      53
+    ],
+    "proofModule": "LeapsInBounds.Proofs.A25.Upper53",
+    "theorem": "A25.upper53"
+  }
+]

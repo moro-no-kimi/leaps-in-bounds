@@ -1,0 +1,14 @@
+{
+  "length": 25,
+  "count": 52,
+  "minimum_distance": 12,
+  "distance_histogram": {
+    "12": 950,
+    "13": 50,
+    "14": 300,
+    "24": 25,
+    "25": 1
+  },
+  "construction": "Paley conference order 26 over GF(5)[t]/(t^2+t+2)",
+  "status": "valid control; not an upper-bound proof"
+}
